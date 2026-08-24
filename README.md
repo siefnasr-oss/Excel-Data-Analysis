@@ -27,7 +27,7 @@ The statistics file will be created automatically.
 If you want to use the code with another file for the same type of task, make sure to update the file names in the code
 and specify the desired name for the statistics file.
 
-# Auther
+# Author
 *I used the `menu_items.xlsx` file from the website **Maven Analytics' Data Playground**.*
 
 Sief Nasr
